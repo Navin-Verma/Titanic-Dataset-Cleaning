@@ -145,9 +145,9 @@ Titanic-Dataset-Cleaning/
 ├── Output/
 │   └── Cleaned_Dataset.csv
 │
-├── Titanic_Data_Cleaning.ipynb
+├── README.md
 │
-└── README.md
+└── Titanic_Data_Cleaning.ipynb
 ```
 
 ---
